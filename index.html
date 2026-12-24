@@ -112,7 +112,7 @@ html[dir="rtl"] .nav-in{padding:10px 18px 10px 12px}
 .icon-btn:hover{transform:rotate(18deg) scale(1.06)}
 .icon-btn svg{width:18px;height:18px}
 .menu-btn{display:none}
-@media (max-width:1040px){
+@media (max-width:1160px){
   .links{position:fixed;top:78px;inset-inline:16px;flex-direction:column;padding:12px;border-radius:20px;background:var(--surface-solid);border:1px solid var(--line);box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(-10px);transition:.3s}
   .links.open{opacity:1;pointer-events:auto;transform:none}
   .links a{padding:12px 14px;font-size:16px}
@@ -582,10 +582,10 @@ html[lang="ar"] .case b{letter-spacing:0;font-size:14px}
 .nav-clock[hidden]{display:none}
 .nav-clock-label{color:var(--muted);font-size:10px}
 .nav-clock time{font-size:13px;font-weight:600}
-@media (min-width:1041px) and (max-width:1210px){
+@media (min-width:1161px){
   .nav-in{gap:8px}
   .links{gap:2px}
-  .links a{padding-inline:7px;font-size:13px}
+  .links a{padding-inline:6px}
   .tools{gap:6px}
 }
 @media (max-width:520px){
@@ -599,6 +599,16 @@ html[lang="ar"] .case b{letter-spacing:0;font-size:14px}
   .nav .icon-btn,.nav .nav-cv{width:32px;height:32px}
   .nav .nav-clock{min-inline-size:54px;height:32px;padding-inline:4px}
   .nav .nav-clock time{font-size:12px}
+}
+@media (max-width:360px){
+  .nav{padding-inline:6px}
+  .nav-in,html[dir="rtl"] .nav-in{padding-inline:6px;gap:6px}
+  .nav .tools{gap:2px}
+  .nav .nav-clock{padding-inline:3px}
+  .nav .nav-clock-label{font-size:9px}
+  .nav .lang button,.nav .lang .pill{width:25px}
+  .nav .brand b{width:28px;height:28px}
+  .nav .icon-btn,.nav .nav-cv{width:30px;height:30px}
 }
 .nav-cta{color:#0b0f18;background:linear-gradient(135deg,var(--gold),var(--gold-2));box-shadow:0 8px 24px -10px var(--glow-a)}
 .nav-cv:hover,.nav-cta:hover{transform:translateY(-2px)}
